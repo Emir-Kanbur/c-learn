@@ -2,8 +2,8 @@
 
 #include <stdlib.h>
 
-int main() {
-  printf("Hello Word");
+int main(void) {
+  printf("Hello World\n");
 
   return 0;
 }

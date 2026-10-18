@@ -4,6 +4,8 @@
 *.out
 *.app
 *.exe
+*.i
+*.s
 
 # Derlenmiş ikili (binary) dosyalar (Uzantısız yürütülebilir dosyalar)
 hello
@@ -44,3 +46,6 @@ compile_commands.json
 build/
 bin/
 out/
+
+# Derleme sonucu oluşan uzantısız yürütülebilir dosyalar
+2-yobu/uygulama-2
