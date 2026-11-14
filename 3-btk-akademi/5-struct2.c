@@ -14,7 +14,7 @@ int main(void) {
   struct PersonelBilgisi Personel1;
 
   // 3. Değer atamaları ve işlemler burada yapılır:
-  strcpy(Personel1.Isim, "Emir");
+  strcpy(Personel1.Isim, "Deneme");
   strcpy(Personel1.Cinsiyet, "Erkek");
   Personel1.Yas = 20;
   Personel1.Maas = 23000;
