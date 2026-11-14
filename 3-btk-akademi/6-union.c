@@ -6,7 +6,7 @@ union veri {
   double d;
 };
 
-int main() {
+int main(void) {
   union veri v;
 
   v.i = 42;

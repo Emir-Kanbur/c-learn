@@ -7,7 +7,7 @@ enum Seviye {
   Yuksek = 30,
 };
 
-int main() {
+int main(void) {
   enum Seviye OdaSicakligi = Orta;
 
   if (OdaSicakligi == Orta) {

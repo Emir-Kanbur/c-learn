@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() {
+int main(void) {
   char karakter = 'C';
   int tamsayi = 1;
   float gercel_sayi = 10.4f;
@@ -13,16 +13,16 @@ int main() {
   // Print variable value with their memory adress
 
   printf("Karakterinin degeri %c, karakter degiskenin adresi = %p\n", karakter,
-         &karakter);
+         (void *)&karakter);
 
   printf("Tamsayinin degeri %d, tamsayi degerinin adresi = %p\n", tamsayi,
-         &tamsayi);
+         (void *)&tamsayi);
 
   printf("Gercel sayi degeri %f, gercel sayinin adresi = %p\n", gercel_sayi,
-         &gercel_sayi);
+         (void *)&gercel_sayi);
 
   printf("Buyuk tam sayi degeri %lld, buyuk tam sayinin adresi = %p",
-         buyuk_tamsayi, &buyuk_tamsayi);
+         buyuk_tamsayi, (void *)&buyuk_tamsayi);
 
   return 0;
 }

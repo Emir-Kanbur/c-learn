@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main(void) {
 
   int toplama, cikarma, carpma, bolme, sayi1, sayi2;
 

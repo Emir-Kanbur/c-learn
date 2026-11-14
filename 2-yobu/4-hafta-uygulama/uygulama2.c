@@ -8,10 +8,13 @@ vize %30 final %60 odev %10
 
 */
 
-int main() {
+int main(void) {
   int vize, final, odev, ortalama;
   printf("notlari giriniz: ");
-  scanf("%d%d%d", &vize, &final, &odev);
+  if (scanf("%d%d%d", &vize, &final, &odev) != 3) {
+    fprintf(stderr, "Gecersiz veya eksik girdi.\n");
+    return 1;
+  }
 
   if (vize <= 0 || vize >= 100) {
     printf("not belirtilen duruma uygun degil");

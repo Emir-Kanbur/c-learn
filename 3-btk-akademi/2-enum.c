@@ -11,7 +11,7 @@ enum gunler {
   Pazar,
 };
 
-int main() {
+int main(void) {
 
   enum gunler bugun = Pazar;
 

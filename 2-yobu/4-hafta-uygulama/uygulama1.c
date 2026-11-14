@@ -3,12 +3,15 @@
 
 // kullanıcıdan 3 sayi al en buyuk yazdir.
 
-int main() {
+int main(void) {
 
   int x, y, z;
 
   printf("3 sayi giriniz: ");
-  scanf("%d%d%d", &x, &y, &z);
+  if (scanf("%d%d%d", &x, &y, &z) != 3) {
+    fprintf(stderr, "Gecersiz veya eksik girdi.\n");
+    return 1;
+  }
 
   if (x >= y && x >= z) {
     printf("%d x en buyuk sayidir", x);

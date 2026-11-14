@@ -1,15 +1,21 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main(void) {
 
   float yariCap, cevre, alan, PI;
 
   printf("Lutfen dairenin yaricapini giriniz:");
-  scanf("%f", &yariCap);
+  if (scanf("%f", &yariCap) != 1) {
+    fprintf(stderr, "Gecersiz veya eksik girdi.\n");
+    return 1;
+  }
 
   printf("Lutfen hesaplanacak pi sayisini giriniz:");
-  scanf("%f", &PI);
+  if (scanf("%f", &PI) != 1) {
+    fprintf(stderr, "Gecersiz veya eksik girdi.\n");
+    return 1;
+  }
 
   cevre = 2 * PI * yariCap;
 

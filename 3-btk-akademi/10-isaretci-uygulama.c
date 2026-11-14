@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() {
+int main(void) {
   int sayi1, sayi2, toplam;
   int *isaretci1, *isaretci2;
 
@@ -9,7 +9,10 @@ int main() {
   isaretci1 = &sayi1;
   isaretci2 = &sayi2;
 
-  scanf("%d%d", isaretci1, isaretci2);
+  if (scanf("%d%d", isaretci1, isaretci2) != 2) {
+    fprintf(stderr, "Gecersiz veya eksik girdi.\n");
+    return 1;
+  }
 
   toplam = *isaretci1 + *isaretci2;
 

@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main(void) {
   int sayi1, sayi2;
 
   sayi1 = 10 + 33;

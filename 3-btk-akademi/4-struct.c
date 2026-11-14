@@ -7,7 +7,7 @@ struct Ogrenci {
   double not;
 };
 
-int main() {
+int main(void) {
   struct Ogrenci ogr1 = {"Efekan", 156, 87.65};
 
   printf("isim: %s\n", ogr1.isim);

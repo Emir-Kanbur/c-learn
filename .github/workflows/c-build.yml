@@ -1,0 +1,27 @@
+name: C Build Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: C11 (${{ matrix.compiler }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [gcc, clang]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check examples
+        env:
+          CC: ${{ matrix.compiler }}
+        run: bash scripts/check-build.sh

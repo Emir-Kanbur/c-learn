@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main(void) {
   int x, y, toplam, kalan, carpim, bolum, mod;
 
   x = 15;

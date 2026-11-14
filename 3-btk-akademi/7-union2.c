@@ -9,7 +9,7 @@ union Veri {
   char str[25];
 };
 
-int main() {
+int main(void) {
   union Veri e;
   e.i = 5;
   e.d = 123;

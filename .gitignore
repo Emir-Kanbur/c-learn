@@ -49,3 +49,7 @@ out/
 
 # Derleme sonucu oluşan uzantısız yürütülebilir dosyalar
 2-yobu/uygulama-2
+
+# Ders tesliminin yerel kopyaları ve derlenmiş çıktıları
+/2-yobu/odev-4/*_Odev4_B[123].c
+/2-yobu/odev-4/b[123]

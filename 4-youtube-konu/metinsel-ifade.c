@@ -6,14 +6,14 @@ dizi işareti [] veya * işareti kullanilir.
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main(void) {
   char sehir[] = "Zonguldak";
 
   printf("Sehriniz: %s", sehir);
 
   printf("\n");
 
-  char vilayet[3] = "Van";
+  char vilayet[] = "Van";
 
   printf("Vilayet: %s", vilayet);
 

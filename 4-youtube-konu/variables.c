@@ -2,7 +2,7 @@
 
 #include <stdlib.h>
 
-int main() {
+int main(void) {
   char benimHarf = 'E';
   int sayi = 123;
   char *metin = "selam, nasilsin?";

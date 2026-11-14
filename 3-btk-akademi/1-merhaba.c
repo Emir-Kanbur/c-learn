@@ -2,7 +2,7 @@
 
 #include <stdlib.h>
 
-int main() {
+int main(void) {
   printf("Merhaba Dunya");
 
   return 0;

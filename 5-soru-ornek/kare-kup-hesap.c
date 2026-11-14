@@ -1,16 +1,19 @@
 #include <stdio.h>
-#include <stdlib.h>
 
-int main() {
-  float sayi1, sayi2, sayi3, sayi4;
+int main(void) {
+  double sayi;
 
-  printf("Sayilari giriniz: ");
-  scanf("%f %f %f %f", &sayi1, &sayi2, &sayi3, &sayi4);
+  printf("Bir sayi giriniz: ");
+  if (scanf("%lf", &sayi) != 1) {
+    fprintf(stderr, "Gecerli bir sayi giriniz.\n");
+    return 1;
+  }
 
-  printf("Sayinin kendisi %f\n", sayi1);
-  printf("Sayinin karesi %f\n", sayi1 * sayi1);
-  printf("Sayinin kupu %f\n", sayi1 * sayi1 * sayi1);
-  print("Sayinin karesinin karesi %f\n", sayi1 * sayi1 * sayi1 * sayi1);
+  double kare = sayi * sayi;
+  printf("Sayinin kendisi: %f\n", sayi);
+  printf("Sayinin karesi: %f\n", kare);
+  printf("Sayinin kupu: %f\n", kare * sayi);
+  printf("Sayinin karesinin karesi: %f\n", kare * kare);
 
   return 0;
 }

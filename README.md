@@ -6,7 +6,7 @@ C programlama dilini öğrenirken tutulan ders notları ve yazılan örnek progr
 
 | Klasör | İçerik |
 | --- | --- |
-| [`1-kisa-bilgi/`](./1-kisa-bilgi/) | C ile ilgili kısa notlar |
+| [`1-kisa-bilgi/`](./1-kisa-bilgi/) | Türler, biçim belirteçleri ve giriş/çıkış için kısa başvuru |
 | [`2-yobu/`](./2-yobu/) | YOBÜ ders notları ve uygulamaları |
 | [`3-btk-akademi/`](./3-btk-akademi/) | BTK Akademi kapsamında hazırlanan örnekler |
 | [`4-youtube-konu/`](./4-youtube-konu/) | Video derslerindeki konu örnekleri |
@@ -22,7 +22,13 @@ gcc -std=c11 -Wall -Wextra -pedantic 4-youtube-konu/hello-world.c -o build/hello
 ./build/hello-world
 ```
 
-Başka bir örneği denemek için kaynak dosyanın yolunu değiştirin. Örneklerin her biri kendi `main` işlevini içerebildiğinden, birden fazla C dosyasını aynı anda derlemek yerine tek dosya seçin. Derleme çıktıları `build/` altında tutulur ve Git'e eklenmez.
+Başka bir örneği denemek için kaynak dosyanın yolunu değiştirin. Her C örneği kendi `main` işlevine sahiptir. Derleme çıktıları için `build/` dizinini kullanabilirsiniz.
+
+Git tarafından izlenen tüm örnekleri C11 ile ayrı ayrı derlemek için aşağıdaki komutu çalıştırın. Derleyiciyi `CC` ile seçebilirsiniz. GitHub Actions aynı komutu GCC ve Clang ile çalıştırır.
+
+```sh
+CC=clang bash scripts/check-build.sh
+```
 
 ## Kaynaklar ve lisans
 
